@@ -86,59 +86,6 @@ studytrack/
 
 ---
 
-# Como Executar o Projeto
-
-## Pré-requisitos
-
-* Flutter instalado
-* Android Studio
-* VS Code
-* Dispositivo Android ou emulador
-
-## Instalação
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/ArthurDouglasSS/StudyTrack.git
-```
-
-Acesse a pasta:
-
-```bash
-cd StudyTrack
-```
-
-Instale as dependências:
-
-```bash
-flutter pub get
-```
-
-Execute o aplicativo:
-
-```bash
-flutter run
-```
-
----
-
-# Geração do APK
-
-Para gerar o APK:
-
-```bash
-flutter build apk
-```
-
-O arquivo será gerado em:
-
-```bash
-build/app/outputs/flutter-apk/app-release.apk
-```
-
----
-
 # Motivação Acadêmica
 
 Este projeto foi desenvolvido como atividade extensionista com foco na aplicação prática dos conhecimentos adquiridos durante o curso, envolvendo:
